@@ -1,0 +1,13 @@
+# Local toolchain / cached SDKs (do not redistribute)
+android-sdk/
+gradle-*/
+vendor/
+target/
+build/
+
+# Build artifacts
+*.apk
+!releases/*.apk
+
+# OS
+.DS_Store
